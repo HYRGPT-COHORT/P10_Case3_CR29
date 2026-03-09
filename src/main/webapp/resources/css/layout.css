@@ -1,0 +1,85 @@
+html,body{height:100%}
+
+.app-shell{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+.app-main{flex:1 0 auto}
+
+.nav,
+.app-shell > .nav{
+  min-height:52px;
+  background:var(--nav);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 14px;
+}
+
+.nav-left,.nav-right{display:flex;align-items:center;gap:12px}
+.brand{font-weight:800;letter-spacing:.2px}
+
+.nav-link,
+.app-shell > .nav .nav-link{
+  color:#e5e7eb;
+  text-decoration:none;
+  font-size:13px;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+
+.nav-link.active,
+.app-shell > .nav .nav-link.active{color:#fff}
+
+.nav-link:hover,
+.app-shell > .nav .nav-link:hover{text-decoration:underline}
+
+.user-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 10px;
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:999px;
+  background:rgba(255,255,255,.12);
+  color:#fff;
+}
+
+.user-chip-icon{
+  display:inline-grid;
+  place-items:center;
+  width:18px;
+  height:18px;
+  font-size:11px;
+  border-radius:50%;
+  background:rgba(255,255,255,.22);
+}
+
+.user-chip-name{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.1px;
+  max-width:120px;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.footer,
+.app-shell > .footer{
+  margin-top:auto;
+  background:var(--nav);
+  color:#e5e7eb;
+  min-height:40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 14px;
+  font-size:12px;
+  gap:10px;
+  flex-wrap:wrap;
+}

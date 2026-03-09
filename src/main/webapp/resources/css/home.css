@@ -1,0 +1,46 @@
+.app-main.wrap.home-main {
+	max-width: 1000px !important;
+	width: min(1000px, calc(100% - 28px));
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.home-main .grid {
+	gap: 20px;
+	align-items: stretch;
+}
+
+.home-main .card-body p.muted {
+	margin-bottom: 12px;
+}
+
+.home-main .card-body p.muted+.btn {
+	margin-top: 0;
+}
+
+.home-main .card-body .btn {
+	width: 100%;
+	justify-content: center;
+}
+
+.home-main .card-body .btn+.btn {
+	margin-top: 10px;
+}
+
+.home-main #searchForm {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.home-main #searchForm label {
+	margin: 0;
+}
+
+.home-main #searchForm .err {
+	margin-top: 0;
+}
+
+.home-main #searchForm .btn.primary {
+	margin-top: 4px;
+}
